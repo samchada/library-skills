@@ -1,0 +1,15 @@
+{
+  "name": "samchada-library-skills",
+  "owner": {
+    "name": "Sam Chada",
+    "url": "https://samchada.com"
+  },
+  "plugins": [
+    {
+      "name": "public-library-skills",
+      "displayName": "Public Library Skills",
+      "source": "./plugins/public-library-skills",
+      "description": "A skills pack for AI coding assistants supporting public-library work. Defensive defaults a general LLM doesn't bring: intellectual freedom, patron privacy, accessibility, equity. Covers book challenges, public records, policy drafting, trustee onboarding, collection development, programs, reporting, and library-tech work."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "public-library-skills",
+  "version": "0.1.0",
+  "description": "Skills for public-library work — book challenges, public records, policy, trustees, collection, programs, reporting, library tech. Defensive, equity-default, ALA-aligned.",
+  "author": {
+    "name": "Sam Chada",
+    "url": "https://samchada.com"
+  },
+  "license": "MIT",
+  "homepage": "https://samchada.com",
+  "skills": [
+    "./skills/book-challenge-response",
+    "./skills/library-worker-voice",
+    "./skills/patron-complaint-response",
+    "./skills/accessibility-accommodation-letter",
+    "./skills/public-records-response",
+    "./skills/board-packet-assemble",
+    "./skills/policy-update-draft",
+    "./skills/trustee-onboarding-doc",
+    "./skills/ohio-pls-annual-report",
+    "./skills/imls-grant-narrative",
+    "./skills/monthly-stats-summary",
+    "./skills/weed-decision",
+    "./skills/readers-advisory-thoughtful",
+    "./skills/collection-gap-audit",
+    "./skills/storytime-plan",
+    "./skills/program-design-equity-default",
+    "./skills/bilingual-program-flyer",
+    "./skills/marc-or-bibframe-import",
+    "./skills/patron-data-handling"
+  ]
+}
